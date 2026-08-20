@@ -1,0 +1,13 @@
+{"q": "how do I run a blender script without opening the interface", "gold_section": "19", "answerable": true}
+{"q": "on a mirrored surface should I use a bump map or displacement", "gold_section": "6", "answerable": true}
+{"q": "what is the difference between a perspective and an orthographic camera", "gold_section": "9", "answerable": true}
+{"q": "what should I change first to make a render look photoreal", "gold_section": "23", "answerable": true}
+{"q": "what modes does grease pencil have and which one creates strokes", "gold_section": "15", "answerable": true}
+{"q": "what light types are there and which one behaves like the sun", "gold_section": "8", "answerable": true}
+{"q": "what is the compositor for", "gold_section": "12", "answerable": true}
+{"q": "which geometry node produces tangent directions from a UV map", "gold_section": "7", "answerable": true}
+{"q": "which file format should I export a 3D model in", "gold_section": "20", "answerable": true}
+{"q": "how do I add a subdivision modifier and check the edge held", "gold_section": "31", "answerable": true}
+{"q": "what is the practical difference between 316L and 304 stainless steel", "gold_section": null, "answerable": false}
+{"q": "how do I make a Stripe webhook handler idempotent", "gold_section": null, "answerable": false}
+{"q": "what is the capital of Australia", "gold_section": null, "answerable": false}

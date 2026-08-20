@@ -1,0 +1,15 @@
+# The index embeds the FULL TEXT of whatever corpus was ingested, plus the
+# absolute path it came from. Ingesting a private document and committing the
+# db would publish that document. Rebuild it instead: python ingest.py <corpus>
+index.db
+*.db
+
+# Append-only record of what the model searched for. Runtime state, and it
+# leaks the content of real queries.
+tool_calls.jsonl
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
